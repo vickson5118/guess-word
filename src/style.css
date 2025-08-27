@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-image: url("/public/assets/resources/bg-guess-the-word.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#app{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
+
+.author-info {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 16px;
+    color: rgb(55, 65, 81);
+}
+
+.author-info a {
+    text-decoration: none;
+}
+
+.game-container{
+    width: 650px;
+    height: 470px;
+    background-color: #000;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+.game-container h1{
+    text-align: center;
+    color: #672171;
+    margin-top: 30px;
+    font-family: "Outfit", sans-serif;
+    font-size: 1.25rem;
+}
+
+.word-scramblle-container{
+    width: 90%;
+    height: 70px;
+    background-color: #4A5567;
+    margin-top: 30px;
+    font-family: "Outfit", sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 70px;
+    color: white;
+    letter-spacing: 20px;
+    border-radius: 5px;
+    box-shadow: -1px 5px 3px  0 rgba(74,85,103,0.75);
+    -webkit-box-shadow: -1px 5px 3px  0 rgba(74,85,103,0.75);
+    -moz-box-shadow: -1px 5px 3px  0 rgba(74,85,103,0.75);
+}
+
+.tries-mistake-container{
+    width: 90%;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: white;
+    font-family: "Outfit", sans-serif;
+    font-size: 0.75rem;
+    padding: 0 80px;
+}
+
+.tries-mistake-container span.check-code{
+    display: inline-block;
+    margin-right: 5px;
+    height: 8px;
+    width: 8px;
+    background-color: #97A3B6;
+    border-radius: 50%;
+}
+
+.tries-mistake-container span:nth-child(2){
+    margin-left: 10px;
+}
+
+.input-container{
+    width: 90%;
+    height: 120px;
+    margin: 30px auto 0;
+    text-align: center;
+}
+
+.input-container input{
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border: 2px solid #4A5567;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    outline: none;
+    color: white;
+    font-family: "Outfit", sans-serif;
+    font-size: 1.25rem;
+    padding-left: 20px;
+    position: relative;
+}
+
+.input-container input:focus{
+    border: 2px solid #7429C6;
+}
+
+.input-container input:focus-within::after{
+    content: "-";
+    font-size: 3rem;
+    font-family: "Outfit", sans-serif;
+    color: white;
+}
+
+.button-container{
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.button-container button {
+    font-family: "Outfit", sans-serif;
+    font-size: 0.875rem;
+    background-color: #C951E7;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    filter: drop-shadow(0px 4px 0px #7b248a);
+}
+
